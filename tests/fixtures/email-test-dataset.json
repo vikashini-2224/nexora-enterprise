@@ -1,0 +1,16 @@
+[
+  { "id": "E01", "category": "client_request", "client": "Ramesh Kumar", "owner": "Priya Srinivasan", "subject": "Request for FY 2025-26 Income Tax Return", "expectedAction": "create_task", "expectedReview": "Pending Review" },
+  { "id": "E02", "category": "client_request", "client": "Lakshmi Narayanan", "owner": "Priya Srinivasan", "subject": "GST Filing for Nov 2026", "expectedAction": "create_task", "expectedReview": "Pending Review" },
+  { "id": "E03", "category": "client_request", "client": "Suresh Babu", "owner": "Priya Srinivasan", "subject": "TDS Return Q3", "expectedAction": "create_task", "expectedReview": "Pending Review" },
+  { "id": "E04", "category": "client_request", "client": "Meena Krishnan", "owner": "Arun Kumar", "subject": "Annual Audit Preparation", "expectedAction": "create_task", "expectedReview": "Pending Review" },
+  { "id": "E05", "category": "client_request", "client": "Vijay Anand", "owner": "Arun Kumar", "subject": "Monthly Bookkeeping", "expectedAction": "create_task", "expectedReview": "Pending Review" },
+  { "id": "E06", "category": "client_request", "client": "Rajesh Menon", "owner": "Arun Kumar", "subject": "Financial Reporting Q4", "expectedAction": "create_task", "expectedReview": "Pending Review" },
+  { "id": "E07", "category": "client_request", "client": "Kavitha Rao", "owner": "Divya Nair", "subject": "Compliance Filing 2026", "expectedAction": "create_task", "expectedReview": "Pending Review" },
+  { "id": "E08", "category": "client_request", "client": "Senthil Kumar", "owner": "Divya Nair", "subject": "Advance Tax Calculation", "expectedAction": "create_task", "expectedReview": "Pending Review" },
+  { "id": "E09", "category": "client_request", "client": "Prakash Reddy", "owner": "Naveen Reddy", "subject": "Tax Return 2026", "expectedAction": "create_task", "expectedReview": "Pending Review" },
+  { "id": "E10", "category": "client_request", "client": "Anitha Shetty", "owner": "Naveen Reddy", "subject": "GST Reconciliation", "expectedAction": "create_task", "expectedReview": "Pending Review" },
+  { "id": "E11", "category": "automated", "client": null, "owner": null, "subject": "Welcome to ChatGPT Plus", "expectedAction": "ignore", "expectedReview": "Dismissed" },
+  { "id": "E12", "category": "automated", "client": null, "owner": null, "subject": "Weekly Tax Newsletter", "expectedAction": "ignore", "expectedReview": "Dismissed" },
+  { "id": "E13", "category": "followup", "client": "Ramesh Kumar", "owner": "Priya Srinivasan", "subject": "Re: Request for FY 2025-26 Income Tax Return", "expectedAction": "link_followup", "expectedReview": "Pending Review" },
+  { "id": "E14", "category": "unknown_sender", "client": null, "owner": null, "subject": "New Business Inquiry", "expectedAction": "needs_review", "expectedReview": "Pending Review" }
+]

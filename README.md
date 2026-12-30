@@ -1,3 +1,5 @@
+> **Portfolio context:** Hands-on React and Supabase project. This repository includes application code, database migrations, integration documentation and test fixtures. The workflows below describe the project's scope; deployment and integration behavior depend on environment configuration.
+
 # Nexora Enterprise
 
 Enterprise accounting firm workflow platform: **Incoming Email → Client Identification → AI Classification → Employee Assignment → Task & Document Management → Draft Reply & Human Approval → Reminders → Daily Summary**.
